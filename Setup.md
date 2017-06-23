@@ -1,1 +1,1 @@
-todo
+### This overlay requires the [obs-websocket plugin](https://github.com/Palakis/obs-websocket)!
